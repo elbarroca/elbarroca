@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExNHhqbHRjdmwyNXNkNnFuN3k0Z3pnNnZsYnV3M211bHNjenAyYnZleSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/tXTqLBYNf0N7W/giphy.gif" width="60%" height="auto" alt="Matrix Code GIF">
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExN3IzbThxZ2dmeXNnb2c2MzQ2cWt2NW5pazN1enQ1Mm96bGZ5NHE5ciZlcD12MV9naWZzX3NlYXJjaCZjdD1n/zo7LbihIZb1mMCubz2/giphy.gif" width="60%" height="auto" alt="Matrix Code GIF">
 
   <h1>
     Hello World! I'm Ricardo Barroca
