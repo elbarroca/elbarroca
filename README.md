@@ -1,11 +1,9 @@
 <div align="center">
-  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExN3IzbThxZ2dmeXNnb2c2MzQ2cWt2NW5pazN1enQ1Mm96bGZ5NHE5ciZlcD12MV9naWZzX3NlYXJjaCZjdD1n/zo7LbihIZb1mMCubz2/giphy.gif" width="60%" height="auto" alt="Matrix Code GIF">
-
   <h1>
     Hello World! I'm Ricardo Barroca
     <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28" alt="Waving Hand">
   </h1>
-  <img src="https://i.giphy.com/media/v1.Y2lkPTc5MGI3NjExbnFudTA1bTF1MTUzZ3JoejgzOXM4MmtoZW4waHh2Y2s4eWgyaDB2ZCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/4OAxDXv4RdUeg38JYi/giphy.gif" width="60%" height="auto" alt="Coding GIF">
+  <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExN3IzbThxZ2dmeXNnb2c2MzQ2cWt2NW5pazN1enQ1Mm96bGZ5NHE5ciZlcD12MV9naWZzX3NlYXJjaCZjdD1n/zo7LbihIZb1mMCubz2/giphy.gif" width="60%" height="auto" alt="Coding GIF">
 
   <h3>Building applied AI products and backend systems from ambiguous problems to working software 🚀</h3>
 
